@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brewel - Slowbar Keliling</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(rgba(246, 243, 239, 0.608), rgba(246, 243, 239, 0.795)),
+      url(background.jpeg);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #2d2d2d;
+    }
+
+    header {
+      background: #3b2a23;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 8%;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .hero-text h2 {
+      font-size: 52px;
+      margin-bottom: 20px;
+      line-height: 1.1;
+    }
+
+    .hero-text p {
+      font-size: 16px;
+      line-height: 1.7;
+      margin-bottom: 25px;
+      color: #555;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #3b2a23;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #5a4034;
+    }
+
+    .hero-image {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .hero-image img {
+      width: 75%;
+      border-radius: 20px;
+      object-fit: cover;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    section {
+      padding: 70px 8%;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 15px;
+      color: #3b2a23;
+    }
+
+    .about p {
+      line-height: 1.8;
+      color: #555;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .menu-card {
+      background: white;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .menu-card h3 {
+      margin-bottom: 10px;
+      color: #3b2a23;
+    }
+
+    .menu-card p {
+      color: #666;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .usp {
+      background: #3b2a23;
+      color: white;
+      text-align: center;
+      border-radius: 20px;
+      padding: 60px 20px;
+    }
+
+    .usp h2 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #241913;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-text h2 {
+        font-size: 38px;
+      }
+
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Brewel</h1>
+    <nav>
+      <a href="#about">Tentang</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Slowbar Keliling<br>Dengan Rasa Yang Proper</h2>
+      <p>
+        Brewel hadir sebagai slowbar kopi keliling yang menghadirkan pengalaman ngopi santai dengan seduhan manual, rasa specialty, dan harga yang tetap terjangkau untuk semua kalangan.
+      </p>
+      <a href="#about" class="btn">Kenal Lebih Dekat</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="logo.brewel.jpeg" alt="Coffee">
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">Tentang Brewel</h2>
+    <p>
+      Brewel merupakan usaha slowbar kopi keliling yang ingin menghadirkan pengalaman minum kopi yang berbeda dari kopi keliling biasa. Tidak hanya menyediakan kopi manual brew, Brewel juga menyediakan berbagai pilihan menu seperti latte, matcha, teh, dan kopi susu agar semua orang tetap bisa menikmati suasana nongkrong yang santai dan nyaman.
+    </p>
+  </section>
+
+  <section id="menu">
+    <h2 class="section-title">Menu Kami</h2>
+
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="v60.webp" width="50%" align="right">
+        <h3>Filter Coffee</h3>
+        <p>Hot & Ice<br>Rp20.000</p>
+      </div>
+
+      <div class="menu-card"> 
+        <h3>Latte & Cappuccino</h3>
+        <img src="Latte.jpg" width="60%" align="right">
+        <p>Hot & Ice<br>Rp15.000</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="Kopsus.png" width="50%" align="right">
+        <h3>Kopi Susu Series</h3>
+        <p>Gula Aren, Vanilla, Hazelnut, Pandan, Butterscotch, Salted Caramel.<br>Rp12.000</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="matcha.webp" width="50%" align="right">
+        <h3>Non Coffee</h3>
+        <p>Matcha, Lemon Tea, Lychee Tea.<br>Mulai Rp10.000</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="usp">
+      <h2>"Kopi Serius, Harga Misterius"</h2>
+      <p>
+        Brewel hadir untuk semua orang yang ingin menikmati kopi enak tanpa harus pergi ke coffee shop mahal.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Kontak & Lokasi</h2>
+    <p style="line-height: 1.8; color: #555;">
+      Jl. Kp Salo RT 06 RW 005 No. 46, Kembangan, Jakarta Barat.<br>
+      Instagram : @brewel.coffee<br>
+      TikTok : @brewel.coffee
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Brewel - Slowbar Keliling</p>
+  </footer>
+
+</body>
+</html>
